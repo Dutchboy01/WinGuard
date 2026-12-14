@@ -15,9 +15,9 @@
     <InformationalVersion>1.0.2</InformationalVersion>
     <IncludeSourceRevisionInInformationalVersion>false</IncludeSourceRevisionInInformationalVersion>
     <Product>WinGuard</Product>
-    <Authors>Corpse</Authors>
-    <Company>Corpse</Company>
-    <Copyright>© Corpse</Copyright>
+    <Authors>Dutchboy01</Authors>
+    <Company>Dutchboy01</Company>
+    <Copyright>© Dutchboy01</Copyright>
     <ApplicationIcon>winguard.ico</ApplicationIcon>
   </PropertyGroup>
   <ItemGroup>

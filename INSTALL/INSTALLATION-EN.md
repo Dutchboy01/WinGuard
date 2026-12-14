@@ -37,4 +37,4 @@ Just click **"Revert all"** in the app, or untick a specific tweak and re-apply.
 
 WinGuard is a project built with care to respect your privacy 100%. If you hit a bug or have an idea, feel free to open an *issue* on GitHub.
 
-— by Corpse
+— by Dutchboy01

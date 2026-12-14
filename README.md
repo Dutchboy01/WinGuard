@@ -59,4 +59,4 @@ L'installeur est généré avec **Inno Setup** (`WinGuard.iss`).
 
 ---
 
-Fait avec soin — **by Corpse** ❤️
+Fait avec soin — **by Dutchboy01** ❤️
