@@ -37,4 +37,4 @@ Clique simplement sur **« Tout annuler »** dans l'appli, ou décoche un régla
 
 WinGuard est un projet fait avec soin pour respecter ta vie privée à 100 %. Si tu trouves un bug ou que tu as une idée, n'hésite pas à ouvrir une *issue* sur GitHub.
 
-— by Corpse
+— by Dutchboy01

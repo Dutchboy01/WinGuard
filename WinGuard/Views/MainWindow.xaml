@@ -43,7 +43,7 @@
                         <TextBlock Text="WinGuard" FontSize="19" FontWeight="Bold" Foreground="{StaticResource TextPrimary}"/>
                         <TextBlock Text="{loc:Tr AppTagline}" FontSize="10.5" Foreground="{StaticResource TextSecondary}"
                                    TextWrapping="Wrap" TextTrimming="None" Margin="0,2,0,0"/>
-                        <TextBlock Text="by Corpse" FontSize="9.5" FontStyle="Italic" Opacity="0.6" Margin="0,3,0,0"
+                        <TextBlock Text="by Dutchboy01" FontSize="9.5" FontStyle="Italic" Opacity="0.6" Margin="0,3,0,0"
                                    Foreground="{StaticResource TextSecondary}"/>
                     </StackPanel>
                 </Grid>
